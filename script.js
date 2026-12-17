@@ -22,7 +22,7 @@ const divide = (arr, n) => {
   return dividedArr;
   }  
 };
-
+ 
 
 
 const n = prompt("Enter n: ");
